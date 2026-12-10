@@ -1,0 +1,6 @@
+{
+  "name": "Student Academic & Code Workspace",
+  "description": "Centralized academic workspace for IT and CS students to manage coursework files, write and analyze code, organize subject activities, and sync across devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
